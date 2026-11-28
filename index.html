@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pompiri Plush Toys | Soft Friends For Big Adventures!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-canvas">
+    <!-- Decorative background circles -->
+    <div class="bg-circles" aria-hidden="true">
+      <span class="circle circle-1"></span>
+      <span class="circle circle-2"></span>
+      <span class="circle circle-3"></span>
+      <span class="circle circle-4"></span>
+      <span class="circle circle-5"></span>
+      <span class="circle circle-6"></span>
+    </div>
+
+    <header class="brand-header">
+      <a href="#signup" id="brand-reset" class="brand-mark" aria-label="Pompiri Plush Toys Home">
+        <span class="brand-name">POMPIRI</span>
+        <span class="brand-tagline">PLUSH TOYS</span>
+      </a>
+    </header>
+
+    <!-- Corner plush photos: replace src with a direct image URL or local path like images/bunny.png -->
+    <img
+      src="images/bunny.png"
+      alt="Sweethearts bunny plush toy in top right corner"
+      class="plush-decor plush-bunny"
+      onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 240 240%22><ellipse cx=%2295%22 cy=%2245%22 rx=%2222%22 ry=%2252%22 transform=%22rotate(-15 95 45)%22 fill=%22%23c69c72%22/><ellipse cx=%22145%22 cy=%2245%22 rx=%2222%22 ry=%2252%22 transform=%22rotate(15 145 45)%22 fill=%22%23c69c72%22/><circle cx=%22120%22 cy=%22125%22 r=%2258%22 fill=%22%23d4ae87%22/><circle cx=%22100%22 cy=%22118%22 r=%226%22 fill=%22%232b2420%22/><circle cx=%22140%22 cy=%22118%22 r=%226%22 fill=%22%232b2420%22/><ellipse cx=%22120%22 cy=%22130%22 rx=%228%22 ry=%226%22 fill=%22%235c3d28%22/></svg>';"
+    />
+
+    <!-- Replace src with a direct image URL or local path like images/teddy-bear.png -->
+    <img
+      src="images/teddy-bear.png"
+      alt="Adorable brown teddy bear plush toy in bottom left corner"
+      class="plush-decor plush-bear"
+      onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 240 240%22><circle cx=%2272%22 cy=%2268%22 r=%2224%22 fill=%22%23c59b76%22/><circle cx=%22168%22 cy=%2268%22 r=%2224%22 fill=%22%23c59b76%22/><circle cx=%22120%22 cy=%22125%22 r=%2264%22 fill=%22%23d7b290%22/><circle cx=%2298%22 cy=%22114%22 r=%227%22 fill=%22%23231d1a%22/><circle cx=%22142%22 cy=%22114%22 r=%227%22 fill=%22%23231d1a%22/><ellipse cx=%22120%22 cy=%22132%22 rx=%2211%22 ry=%228%22 fill=%22%23231d1a%22/></svg>';"
+    />
+
+    <main class="stage">
+      <!-- State 1: Initial Signup View -->
+      <section id="signup-view" class="view active" aria-labelledby="hero-heading">
+        <h1 id="hero-heading" class="hero-title">Soft Friends For Big Adventures!</h1>
+        <p class="hero-subtitle">
+          Many Companions to choose from! Purchase one from<br />
+          as low as $15.99.
+        </p>
+        <p class="form-prompt">Wanna learn more? Enter your email to create an account with us!</p>
+
+        <form id="signup-form" class="signup-form">
+          <label for="email-input" class="sr-only">Email address</label>
+          <input
+            id="email-input"
+            name="email"
+            type="email"
+            inputmode="email"
+            placeholder="Email address"
+            autocomplete="email"
+            required
+          />
+          <button type="submit" id="submit-btn" class="btn-submit">Get Started</button>
+        </form>
+
+        <p id="form-error" class="form-error" role="alert" aria-live="polite"></p>
+      </section>
+
+      <!-- State 2: Confirmation View -->
+      <section id="thanks-view" class="view" aria-labelledby="thanks-heading" hidden>
+        <p class="thanks-brand">Pompiri Plush Toys</p>
+        <h2 id="thanks-heading" class="thanks-title">Thanks For Signing Up!</h2>
+        <button type="button" id="browse-link" class="browse-link">
+          Browse Our Fluffy Friends! &gt;&gt;
+        </button>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
